@@ -1,0 +1,9 @@
+*.rbxl
+*.rbxlx
+*.rblxmx
+*.rblx
+*.log
+.DS_Store
+
+# Rojo / tool artifacts
+*.project.lock.json

@@ -1,0 +1,86 @@
+{
+  "name": "ParcelPandemonium",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "RequestAcceptDelivery": {
+          "$className": "RemoteFunction"
+        },
+        "RequestPurchaseUpgrade": {
+          "$className": "RemoteFunction"
+        },
+        "RequestSpawnVehicle": {
+          "$className": "RemoteFunction"
+        },
+        "RequestPurchaseCosmetic": {
+          "$className": "RemoteFunction"
+        },
+        "RequestEquipCosmetic": {
+          "$className": "RemoteFunction"
+        },
+        "RequestToggleSquadMode": {
+          "$className": "RemoteFunction"
+        },
+        "RequestSetDeliveryRegion": {
+          "$className": "RemoteFunction"
+        },
+        "DeliveryAssigned": {
+          "$className": "RemoteEvent"
+        },
+        "DeliveryResolved": {
+          "$className": "RemoteEvent"
+        },
+        "PlayerDataUpdated": {
+          "$className": "RemoteEvent"
+        },
+        "ChaosUpdated": {
+          "$className": "RemoteEvent"
+        },
+        "Notification": {
+          "$className": "RemoteEvent"
+        },
+        "RegionUnlocked": {
+          "$className": "RemoteEvent"
+        },
+        "WaypointUpdated": {
+          "$className": "RemoteEvent"
+        },
+        "VehicleSpawned": {
+          "$className": "RemoteEvent"
+        },
+        "SquadStatusUpdated": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "SafetyWorld": {
+        "$path": "src/server/SafetyWorld.server.lua"
+      },
+      "Bootstrap": {
+        "$path": "src/server/Bootstrap.server.lua"
+      },
+      "Services": {
+        "$path": "src/server/Services"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ClientBootstrap": {
+          "$path": "src/client/Bootstrap.client.lua"
+        },
+        "BootstrapMain": {
+          "$path": "src/client/BootstrapMain.module.lua"
+        },
+        "OnboardingFailsafe": {
+          "$path": "src/client/OnboardingFailsafe.client.lua"
+        }
+      }
+    }
+  }
+}

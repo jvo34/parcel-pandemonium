@@ -1,0 +1,60 @@
+local RegionCatalog = {
+    {
+        Id = 1,
+        Key = "Suburbia",
+        DisplayName = "Suburbia",
+        RequiredReputation = 0,
+        RewardMultiplier = 1.0,
+        Hazards = {"Dogs", "TikTok Dancers", "Distracted Drivers", "Sprinklers", "Karens"},
+    },
+    {
+        Id = 2,
+        Key = "PineRidgeForest",
+        DisplayName = "Pine Ridge Forest",
+        RequiredReputation = 120,
+        RewardMultiplier = 1.5,
+        Hazards = {"Bears", "Deer Crossings", "Fallen Trees", "Mud", "Package Squirrels", "Sasquatch"},
+    },
+    {
+        Id = 3,
+        Key = "RockyMountains",
+        DisplayName = "Rocky Mountains",
+        RequiredReputation = 300,
+        RewardMultiplier = 2.0,
+        Hazards = {"Rockslides", "Cliff Roads", "Snow Patches", "Mountain Goats", "Falling Boulders"},
+    },
+    {
+        Id = 4,
+        Key = "DustDevilDesert",
+        DisplayName = "Dust Devil Desert",
+        RequiredReputation = 550,
+        RewardMultiplier = 2.5,
+        Hazards = {"Tumbleweeds", "Dust Storms", "Coyotes", "Heat Mirages", "Giant Cacti", "Roadrunners"},
+    },
+    {
+        Id = 5,
+        Key = "MetroMadnessCity",
+        DisplayName = "Metro Madness City",
+        RequiredReputation = 900,
+        RewardMultiplier = 3.0,
+        Hazards = {"Traffic Jams", "Construction Zones", "Food Couriers", "Cyclists", "Street Performers", "Road Closures"},
+    },
+    {
+        Id = 6,
+        Key = "Antarctica",
+        DisplayName = "Antarctica",
+        RequiredReputation = 1400,
+        RewardMultiplier = 3.5,
+        Hazards = {"Slippery Ice", "Angry Penguins", "Cracking Ice", "Snowstorms", "Package Seals", "Blizzards"},
+    },
+    {
+        Id = 7,
+        Key = "ChaosDimension",
+        DisplayName = "Chaos Dimension",
+        RequiredReputation = 2100,
+        RewardMultiplier = 5.0,
+        Hazards = {"Everything Everywhere All at Once"},
+    },
+}
+
+return RegionCatalog
