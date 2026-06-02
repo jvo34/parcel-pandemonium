@@ -79,6 +79,15 @@
         },
         "OnboardingFailsafe": {
           "$path": "src/client/OnboardingFailsafe.client.lua"
+        },
+        "GameClient": {
+          "$path": "src/client/GameClient.client.lua"
+        },
+        "HUDMain": {
+          "$path": "src/client/HUDMain.module.lua"
+        },
+        "ShopClient": {
+          "$path": "src/client/ShopClient.module.lua"
         }
       }
     }

@@ -50,6 +50,47 @@ local UpgradeCatalog = {
         Cost = 2800,
         Type = "Convenience",
     },
+
+    -- ── Movement upgrades ──────────────────────────────────────────────────
+    {
+        Id = "Skateboard",
+        DisplayName = "Skateboard",
+        Description = "Four wheels. Zero dignity.",
+        Cost = 150,
+        Type = "Movement",
+        WalkSpeedMultiplier = 1.2,
+    },
+    {
+        Id = "Bike",
+        DisplayName = "Delivery Bike",
+        Description = "Cardio and cargo. Name a more iconic duo.",
+        Cost = 350,
+        Type = "Movement",
+        WalkSpeedMultiplier = 1.38,
+    },
+
+    -- ── Spawnable vehicles ────────────────────────────────────────────────
+    {
+        Id = "Motorbike",
+        DisplayName = "YeetEx Motorbike",
+        Description = "Faster than the van. Fewer cup holders.",
+        Cost = 1800,
+        Type = "Vehicle",
+    },
+    {
+        Id = "MuscleCar",
+        DisplayName = "Muscle Car",
+        Description = "Zero MPG. Maximum intimidation.",
+        Cost = 3600,
+        Type = "Vehicle",
+    },
+    {
+        Id = "SportsCar",
+        DisplayName = "Sports Car",
+        Description = "The one your insurance agent warned you about.",
+        Cost = 5500,
+        Type = "Vehicle",
+    },
 }
 
 return UpgradeCatalog
